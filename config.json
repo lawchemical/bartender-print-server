@@ -1,0 +1,15 @@
+{
+  "port": 3001,
+  "bartenderPath": "C:\\Program Files\\Seagull\\BarTender 11.4\\bartend.exe",
+  "templatePath": "C:\\Users\\[Username]\\OneDrive - Peach State Candle Supply\\Label Databases\\New LCP Format.btw",
+  "printerName": "EPSON CW-C6500Au",
+  "allowedOrigins": [
+    "https://bottling.lawchemical.com",
+    "http://localhost:8080"
+  ],
+  "apiKey": null,
+  "tempDirectory": "%TEMP%\\bartender-labels",
+  "logDirectory": "./logs",
+  "rateLimitMax": 20,
+  "rateLimitWindowMs": 60000
+}

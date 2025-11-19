@@ -1,0 +1,28 @@
+{
+  "name": "bartender-print-server",
+  "version": "1.0.0",
+  "description": "Local HTTP server for BarTender label printing integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "install-service": "node install-service.js install",
+    "uninstall-service": "node install-service.js uninstall"
+  },
+  "keywords": [
+    "bartender",
+    "label-printing",
+    "print-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^7.1.5",
+    "winston": "^3.11.0",
+    "node-windows": "^1.0.0-beta.8"
+  }
+}
